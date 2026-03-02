@@ -177,4 +177,3 @@ const WS_URL = 'ws://<YOUR_LOCAL_IP>:8000/ws';
 - **Socket reconnecting**: verify backend `/health` and proxy config.
 - **Mobile cannot connect**: use LAN IP, not `localhost`, on physical devices.
 - **No audio playback**: verify browser autoplay permission and valid `translated_audio` payload.
-
